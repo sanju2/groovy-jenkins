@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('Deploy') {
+        stage('Build') {
             steps {
                 script {
                     def deployScript = load 'scripts/build.groovy'

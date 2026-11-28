@@ -5,20 +5,20 @@ def build(String environment, String application, String version) {
     echo "Version     : ${version}"
     echo "Environment : ${environment}"
 
-    if (environment == "prod") {
-        echo "Dev deployment detected."
+    if (environment == "build") {
+        echo "build deployment detected."
     } else {
-        echo "Production deployment."
+        echo "wrong deployment."
     }
 
-    echo "Deploying ${application}:${version} to ${environment}..."
+    echo "Build ${application}:${version} to ${environment}..."
 
     sh """
-        echo "Running dev command..."
-        echo "kubectl apply -f dev.yaml"
+        echo "Running build command..."
+        echo "kubectl apply -f build.yaml"
     """
 
-    echo "Dev Deployment completed successfully!"
+    echo "Build completed successfully!"
 }
 
 return this
