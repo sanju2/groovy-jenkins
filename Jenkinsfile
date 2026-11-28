@@ -7,7 +7,7 @@ pipeline {
                 script {
                     def deployScript = load 'scripts/build.groovy'
 
-                    deployScript.deploy(
+                    deployScript.build(
                         'dev',
                         'my-application',
                         '1.0.0'
